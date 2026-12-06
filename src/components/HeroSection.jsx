@@ -19,12 +19,12 @@ const HeroSection = () => {
                         <ReactTyped strings={["Data Enthusiast"]} typeSpeed={65} loop/>
                     </h2>
                     <p className='font-medium text-slate-400 mb-10 leading-relaxed 2xl:text-2xl'>
-                    I am a TensorFlow Developer Certified professional with a strong passion for becoming a Software Engineer, AI Engineer, or Data Engineer. I am proficient in collaborative teamwork and thrive in dynamic, team-oriented environments.
+                    Data professional with 3+ years across analytics engineering and data engineering in FMCG and ed-tech. I own analytics solutions end to end: stakeholder requirements, data modeling, pipelines, dashboards, and validation. My work has cut processing time by up to 96% and manual reporting cycles by 39%. I also build LLM-powered analytics workflows and agents (LangGraph, MCP, Airflow).
                     </p>
 
                     <div className='flex items-center'>
 
-                        <a href="https://drive.google.com/file/d/1s5aBkjHoFYerWowbVcQnd7yYfuHrir8Z/view?usp=sharing" className='text-base text-white font-semibold 
+                        <a href="https://drive.google.com/file/d/17tA4bc2ljPJL7seVxf8FYJW6yvDi6srG/view?usp=sharing" className='text-base text-white font-semibold 
                             bg-primary py-3 px-8 rounded-full hover:shadow-lg hover:opacity-80 transition duration-300 ease-in-out
                             2xl:text-xl' target="_blank">
                                 Resume
