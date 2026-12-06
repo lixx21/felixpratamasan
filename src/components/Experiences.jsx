@@ -11,11 +11,12 @@ const data = [
   "Job": "Data Analyst",
   "Period": "Jan 2025 - Present",
   "Description": [
-    "Designed and developed Power BI dashboards and reports to support business needs and provideactionable insights",
-    "Created DAX measures and calculated columns to deliver complex business logic and KPI calculations.",
-    "Mapped, transformed, and modeled data from various sources including Excel, Snowflake, and SemanticModels to build effective data models for reporting.",
-    "Integrated multiple data sources to create unified and reliable reports, enhancing cross-functionalvisibility.",
-    "Collaborated closely with stakeholders to gather reporting requirements, design report layouts, andrefine dashboards based on feedback."
+    "Owned end-to-end delivery of multiple Power BI solutions, translating stakeholder requirements into analytical models and dashboards that shaped sprint priorities and success metrics",
+    "Analyzed dashboard usage and performance data to identify bottlenecks, driving a 40% speed improvement and 20% reduction in capacity consumption",
+    "Standardized reporting logic across data and business teams, improving analytical consistency and dashboard usability based on stakeholder feedback",
+    "Built 10+ datasets and incentive-reporting logic that cut manual processing time from 23 to 14 days (39% faster), directly supporting business decision cycles",
+    "Led UAT and validation across every dashboard release, ensuring analytical outputs were accurate and business-ready before launch",
+    "Partnered with stakeholders to maintain data integrity, keeping data gap issues under 1% — critical for trustworthy reporting"
 ]
   },
   {
